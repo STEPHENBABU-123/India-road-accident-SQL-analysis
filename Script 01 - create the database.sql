@@ -1,0 +1,4 @@
+CREATE DATABASE RoadAccidentDB;
+GO
+USE RoadAccidentDB;
+GO
